@@ -1,0 +1,8 @@
+sysbar.exe
+config.ini
+traffic.csv
+report.txt
+clean.txt
+crash.txt
+*.new
+__pycache__/
